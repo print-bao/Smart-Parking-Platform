@@ -130,13 +130,13 @@ The following documents contain the project planning and management components d
 
 | Document | Description |
 |---|---|
-| [Requirements](Software_Requirements.md) | System requirements and specifications. |
+| [Requirements](Software_Requirements.md) | Software requirements and specification, the functional and non-functional requirements, along with user stories. |
 | [WBS and Timeline](WBS_and_Timeline.md) | Work Breakdown Structure, project timeline, and Gantt chart. |
-| [Product Backlog](Product_Backlog.md) | Backlog items for Login, User Interface, Backend, and Reporting. |
-| [Sprint 1](Sprint_1.md) | Sprint 1 backlog and Trello board. |
-| [Risk Management](Risk_Management.md) | Risk identification, probability, impact, ownership, and response strategies. |
+| [Product Backlog](Product_Backlog.md) | Product backlog items and planned developmenet tasks. |
+| [Sprint Backlogs](Sprint_Backlogs.md) | The individual sprint backlogs and updated Trello boards. |
+| [Risk Management](Risk_Management.md) | Risk identification, probability, impact, ownership, response strategies, and status. |
 | [Communication Plan](Communication_Plan.md) | Development team meeting cadence and reporting methods. |
-| [Stakeholder Analysis and Charters](Stakeholder_Analysis_and_Charters.md) | Power-Interest Grid, Project Charter, and Team Charter. |
+| [Stakeholder Analysis and Charters](Stakeholder_Analysis_and_Charters.md) | Power-Interest Grid, stakeholder management, Project Charter, and Team Charter. |
 | [AI Use Disclosure](AI_Use.md) | Documentation of AI assistance used during the project. |
 
 ## Update Log

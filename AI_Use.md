@@ -15,9 +15,11 @@ ChatGPT
 2. "Can you help me format my RISK_REGISTER.md content so that it is not all over the place?"
 3. "What is the best way to format my Post Mortem?"
 4. "How do I fix my Table of Contents to be more organized?"
+5. "Here is my description for my Project Documentation. Can you help me revise the description to match the updated document names?"
 
 ## What was Kept vs. Changed
 1. I reviewed the revised version and kept things that had improved the overall clarity and grammar. I made sure it matched the original project requirements as well as my ideas. I changed the formatting as I did not like how it was organized and wanted to follow the semester project pdf.
 2. I reviewed the formatting ChatGPT gave me and retained the ordering to improve the readability of my Risk Management. 
 3. I kept the changes since I had no ideas on the formatting for Post Mortem after I had sent ChatGPT my rough draft and worked around that.
 4. I organized my Table of Contents that way it is more cohesive and followed what ChatGPT gave me.
+5. I kept what the descriptions were that ChatGPT gave me since I had given ChatGPT my rough draft I wanted it to align it to align closely to what I was trying to convey.
