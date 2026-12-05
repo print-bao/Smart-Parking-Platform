@@ -58,6 +58,8 @@ The Smart Parking Platform includes the following components:
 3. Garage Monitoring
 4. Payment Processing
 5. Reporting
+6. Notfications and Alerts
+7. System Integration and Testing
 
 These components will allow drivers and parking facility operators to interact with the system and manage parking-related activities.
 
@@ -71,6 +73,7 @@ The primary stakeholders include:
 - City Transportation Departments
 - Finance / Billing
 - Third-Party Payment Providers
+- Mobile Application Users
 
 ### 2.5 Project Timeline
 
@@ -83,6 +86,8 @@ The project follows a 12-week development timeline outlined in the Work Breakdow
 | Garage Monitoring | Weeks 4-8 | 5 Weeks |
 | Payment | Weeks 6-9 | 4 Weeks |
 | Reporting | Weeks 8-12 | 5 Weeks |
+| Notifications and Alerts | Weeks 7-10 | 4 Weeks |
+| System Integration and Testing | Weeks 4-12 | 9 Weeks |
 
 ### 2.6 Project Deliverables
 
@@ -94,6 +99,8 @@ The major project deliverables include:
 4. Garage Monitoring
 5. Payment Processing
 6. Reporting Functionality
+7. Notification and Alerts
+8. System Integration and Testing
 
 ### 2.7 Project Constraints
 

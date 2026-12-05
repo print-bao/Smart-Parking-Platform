@@ -17,6 +17,7 @@ ChatGPT
 4. "How do I fix my Table of Contents to be more organized?"
 5. "Here is my description for my Project Documentation. Can you help me revise the description to match the updated document names?"
 6. "Can you refine my User Stories so it sounds more professional."
+7. "Can you give me a list of fake names for my employees"
 
 ## What was Kept vs. Changed
 1. I reviewed the revised version and kept things that had improved the overall clarity and grammar. I made sure it matched the original project requirements as well as my ideas. I changed the formatting as I did not like how it was organized and wanted to follow the semester project pdf.
@@ -25,3 +26,4 @@ ChatGPT
 4. I organized my Table of Contents that way it is more cohesive and followed what ChatGPT gave me.
 5. I kept what the descriptions were that ChatGPT gave me since I had given ChatGPT my rough draft I wanted it to align it to align closely to what I was trying to convey.
 6. I inputted my user stories into ChatGPT and I didn't change anything the ChatGPT gave me because it correctly conveyed what I wanted to say in a more professional manner.
+7. I kept the fake names ChatGPT gave me for the Resource and Cost Plan

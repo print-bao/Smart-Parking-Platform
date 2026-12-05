@@ -136,6 +136,8 @@ The following documents contain the project planning and management components d
 | [Sprint Backlogs](Sprint_Backlogs.md) | The individual sprint backlogs and updated Trello boards. |
 | [Risk Management](Risk_Management.md) | Risk identification, probability, impact, ownership, response strategies, and status. |
 | [Communication Plan](Communication_Plan.md) | Development team meeting cadence and reporting methods. |
+| [Resource and Cost Plan](Resource_and_Cost_Plan.md) | Resource allocations, estimated development costs, and monthly budget. |
+| [RACI Matrix](RACI_Matrix.md) | Assigned roles and responsibilities. |
 | [Stakeholder Analysis and Charters](Stakeholder_Analysis_and_Charters.md) | Power-Interest Grid, stakeholder management, Project Charter, and Team Charter. |
 | [AI Use Disclosure](AI_Use.md) | Documentation of AI assistance used during the project. |
 
