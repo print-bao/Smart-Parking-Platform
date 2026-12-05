@@ -44,7 +44,7 @@ Risks were identified in the Smart Parking Platform and are organized into categ
 - **Probability:** Medium
 - **Impact:** High
 - **Owner:** Backend/API Team
-- **Response Strategy:** Monitor the real-time parking availability by regularly testing and validating the availbility data to ensure accurate information is being displayed to users.
+- **Response Strategy:** Monitor the real-time parking availability by regularly testing and validating the availability data to ensure accurate information is being displayed to users.
 - **Status / Notes:** Open - Monitor parking availability accuracy and failures.
 
 ### R-04: Security Vulnerabilities Involving User or User's Payment Information
@@ -79,7 +79,7 @@ Risks were identified in the Smart Parking Platform and are organized into categ
 - **Probability:** Medium
 - **Impact:** Medium
 - **Owner:** QA & Testing Team
-- **Response Strategy:** Begin testing development early to allow additional time for testing when neccessary. 
+- **Response Strategy:** Begin testing development early to allow additional time for testing when necessary. 
 - **Status / Notes:** Open - Monitor the testing progress.
 
 ### R-09: Third-Party API Costs Could Increase During Development
@@ -114,7 +114,7 @@ Risks were identified in the Smart Parking Platform and are organized into categ
 - **Probability:** Medium
 - **Impact:** High
 - **Owner:** Project Manager
-- **Response Strategy:** Plan tasks around development teams availability and redistribute work when neccessary.
+- **Response Strategy:** Plan tasks around development teams availability and redistribute work when necessary.
 - **Status / Notes:** Open - Monitor team availability to reduce delays in the development.
 
 ### R-14: Communication Issues Between Development Teams

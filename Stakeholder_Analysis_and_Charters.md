@@ -2,7 +2,7 @@
 # Smart Parking Platform - Stakeholder Analysis and Charters
 
 ## 1. Stakeholder Analysis
-The stakeholder analysis identifies the people and groups that are inolved in the Smart Parking Platform. The stakeholders are organized using a Power-Interest Grid based on the level of their influence and their interest in the project. This helps determine how each stakeholder would be managed and their communication throughout the development of the platform.
+The stakeholder analysis identifies the people and groups that are involved in the Smart Parking Platform. The stakeholders are organized using a Power-Interest Grid based on the level of their influence and their interest in the project. This helps determine how each stakeholder would be managed and their communication throughout the development of the platform.
 
 ### 1.1 Power-Interest Grid
 | Stakeholder | Power | Interest | Category |

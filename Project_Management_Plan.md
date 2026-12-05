@@ -34,11 +34,11 @@ The Smart Parking Platform is intended to address these problems by making it ea
 
 ## Project Acquisition
 
-$oftware ¢orp. had acquired the Smart Parking Plarform project after identifying the difficulties that many driverrs have experienced when searching for available parking and the found the need for better parking management tools that assist parking facility operators.
+$oftware ¢orp. had acquired the Smart Parking Platform project after identifying the difficulties that many drivers have experienced when searching for available parking and the found the need for better parking management tools that assist parking facility operators.
 
-The company proposed the development of a centralized parking platfor that would be able to address the needs of both the drivers and the parking facility operators through web and mobile applications.
+The company proposed the development of a centralized parking platform that would be able to address the needs of both the drivers and the parking facility operators through web and mobile applications.
 
-The initial project scope had been established based on the idea of business needs, stakeholder requirements, and features that were needed to support parking reservations, paymnet processing, garage monitoring, and reporting.
+The initial project scope had been established based on the idea of business needs, stakeholder requirements, and features that were needed to support parking reservations, payment processing, garage monitoring, and reporting.
 
 ## High-Level Requirements
 
@@ -55,7 +55,7 @@ The Smart Parking Platform should provide the following:
 - Notifications and alerts for users
 - Integration with external mapping and navigation services
 
-These are the initial high-level requirements for the platform. Additional requirements will be identified later through stakeholder analysis and requirements elicitation.
+These are the initial high-level requirements for the platform. Detailed functional and non-functional requirements are documented inside the Software Requirements section of this report.
 
 ## Stakeholders
 
@@ -97,7 +97,7 @@ Although the project has an unlimited theoretical budget, it still needs to be p
 
 ## Research Component
 
-As part of the Smart Parking Plaform project, research was conducted on existing parking applications and services. The purpose of this research is to understand the current parking solutions that were already implemented and identify new ways that the Smart Parking Platform could be different.
+As part of the Smart Parking Platform project, research was conducted on existing parking applications and services. The purpose of this research is to understand the current parking solutions that were already implemented and identify new ways that the Smart Parking Platform could be different.
 
 ### Competitive Analysis
 
@@ -109,11 +109,11 @@ As part of the Smart Parking Plaform project, research was conducted on existing
 
 ### Opportunities for the Smart Parking Platform
 
-Based on the competitive analysis, the Smart Parkig Platform will focus on the following:
+Based on the competitive analysis, the Smart Parking Platform will focus on the following:
 - Provide accurate real-time parking availability.
 - Provide a centralized platform for drivers and parking facility operators.
 - Simplify the parking reservations and payment processing.
-- Provide garage operators with occupancy an financial reporting tools.
+- Provide garage operators with occupancy and financial reporting tools.
 - Provide an accessible and user-friendly web and mobile application.
 - Minimize issues that involve any third-party service integrations.
 

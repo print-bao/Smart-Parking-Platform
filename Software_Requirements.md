@@ -18,7 +18,7 @@ The Smart Parking Platfor will be used by the following users:
 - System Administrators
 - Finance and Billing Personnel
 ### 1.4 System Environment 
-The Smart Paerking Platform will be available through web application and mobile applications. The system will utilize backend services, databases, third-party payment services, and external mapping along with navigation APIs.
+The Smart Parking Platform will be available through web application and mobile applications. The system will utilize backend services, databases, third-party payment services, and external mapping along with navigation APIs.
 ### 1.5 Constraints
 - Fixed semester timeline.
 - Dependence on the third-party services and APIs.
@@ -31,6 +31,7 @@ The Smart Paerking Platform will be available through web application and mobile
 - The development teams will coordinate appropriately throughout the development process.
 
 ## Functional Requirements
+The functional requirements define the features and the operations that the Smart Parking Platform is expected to provide.
 ### 2.1 Authentication
 - FR-01: The system will allow drivers to register for an account.
 - FR-02: The system will allow parking operators to register for an account.

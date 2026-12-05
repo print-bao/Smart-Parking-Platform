@@ -1,6 +1,6 @@
 # Work Breakdown Structure & Timeline
 ## Work Breakdown Strcture (WBS) for Parking App 
-This WBS divides the Smart Parking PLatform into smaller components to assist with organizing the project's scope, features, and deliverables.
+This WBS divides the Smart Parking Platform into smaller components to assist with organizing the project's scope, features, and deliverables.
 
 ### 1.0 Smart Parking Platform
 #### 1.1 Authentication
@@ -25,7 +25,7 @@ This WBS divides the Smart Parking PLatform into smaller components to assist wi
 - 1.4.1 Checkout Page
 - 1.4.2 Payment Processing
 - 1.4.3 Payment Receipt
-- 1.4.4 Payment Validatin
+- 1.4.4 Payment Validation
 - 1.4.5 Payment Transaction Records
 #### 1.5 Reporting
 - 1.5.1 Occupancy Report
